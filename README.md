@@ -2,7 +2,26 @@
 
 An interactive cyber risk register for a UK vehicle manufacturer: 10 technologies assessed, 4 rated critical, and 9 of 10 reported CVSS v3.1 scores reproduced exactly from their published vectors.
 
-**Live site:** https://itsashutoshpsingh.github.io/automotive-ot-risk-iec62443-cvss/ (GitHub Pages, served from `docs/`)
+**Live page:** https://itsashutoshpsingh.github.io/portfolio/live/automotive-ot-risk-iec62443-cvss/
+
+![Animated walkthrough of the live page](media/demo.webp)
+
+## How it works
+
+```mermaid
+flowchart LR
+  T["10 technologies<br/>robots, telematics,<br/>infotainment, CAD"] --> C["CVE and<br/>CVSS 3.1 vector"]
+  C --> R["Contextual rating<br/>likelihood x impact"]
+  R --> Z["IEC 62443<br/>zone and conduit"]
+  Z --> M["Mitigation and<br/>residual risk"]
+  M --> P["Roadmap R1 to R10"]
+  C --> U["2026 check<br/>CVSS 4.0, KEV, EPSS"]
+```
+
+## Screenshots
+
+<p><img src="media/desktop.png" alt="Desktop view" width="70%"> <img src="media/phone.png" alt="Phone view" width="24%"></p>
+
 
 ## What it is
 
