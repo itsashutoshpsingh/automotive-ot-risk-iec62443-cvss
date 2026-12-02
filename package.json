@@ -1,0 +1,13 @@
+{
+  "name": "automotive-ot-risk-iec62443-cvss",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive IEC 62443 / ISO 27005 cyber risk register for a UK vehicle manufacturer, with CVSS v3.1 and v4.0 calculators.",
+  "license": "MIT",
+  "author": "Ashutosh Pal Singh",
+  "scripts": {
+    "test": "node --test",
+    "summary": "node scripts/summary.js"
+  },
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,345 @@
+[
+ {
+  "cve": "CVE-2025-31930",
+  "cna": "siemens",
+  "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:N/SA:N",
+  "published": 8.7,
+  "datePublished": "2025-05-13T09:38:43.000Z"
+ },
+ {
+  "cve": "CVE-2026-132724",
+  "cna": "wikimedia-foundation",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": 8.7,
+  "datePublished": "2026-11-24T22:20:33.707Z"
+ },
+ {
+  "cve": "CVE-2026-137507",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "published": 7.1,
+  "datePublished": "2026-11-26T20:02:35.371Z"
+ },
+ {
+  "cve": "CVE-2026-137655",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
+  "published": 5.1,
+  "datePublished": "2026-11-26T20:02:29.742Z"
+ },
+ {
+  "cve": "CVE-2026-141511",
+  "cna": "GitHub_M",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": 8.7,
+  "datePublished": "2026-12-01T20:33:57.713Z"
+ },
+ {
+  "cve": "CVE-2026-114586",
+  "cna": "illumos",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": 8.5,
+  "datePublished": "2026-12-01T20:32:06.306Z"
+ },
+ {
+  "cve": "CVE-2026-136232",
+  "cna": "illumos",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": 4.8,
+  "datePublished": "2026-12-01T20:32:12.168Z"
+ },
+ {
+  "cve": "CVE-2026-136233",
+  "cna": "illumos",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H",
+  "published": 6.8,
+  "datePublished": "2026-12-01T20:32:13.645Z"
+ },
+ {
+  "cve": "CVE-2026-136234",
+  "cna": "illumos",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
+  "published": 4.8,
+  "datePublished": "2026-12-01T20:32:14.786Z"
+ },
+ {
+  "cve": "CVE-2026-136235",
+  "cna": "illumos",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": 8.5,
+  "datePublished": "2026-12-01T20:32:15.857Z"
+ },
+ {
+  "cve": "CVE-2026-136236",
+  "cna": "illumos",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": 8.5,
+  "datePublished": "2026-12-01T20:32:16.910Z"
+ },
+ {
+  "cve": "CVE-2026-136237",
+  "cna": "illumos",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": 4.8,
+  "datePublished": "2026-12-01T20:32:18.106Z"
+ },
+ {
+  "cve": "CVE-2026-136238",
+  "cna": "illumos",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N",
+  "published": 6,
+  "datePublished": "2026-12-01T20:32:19.484Z"
+ },
+ {
+  "cve": "CVE-2026-141470",
+  "cna": "GitHub_M",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": 8.2,
+  "datePublished": "2026-12-01T20:28:15.099Z"
+ },
+ {
+  "cve": "CVE-2026-141471",
+  "cna": "GitHub_M",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "published": 9.1,
+  "datePublished": "2026-12-01T20:29:58.297Z"
+ },
+ {
+  "cve": "CVE-2026-141472",
+  "cna": "GitHub_M",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": 8.7,
+  "datePublished": "2026-12-01T20:31:17.335Z"
+ },
+ {
+  "cve": "CVE-2026-132671",
+  "cna": "wikimedia-foundation",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": 5.1,
+  "datePublished": "2026-11-24T22:33:15.590Z"
+ },
+ {
+  "cve": "CVE-2026-132725",
+  "cna": "wikimedia-foundation",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N",
+  "published": 5.1,
+  "datePublished": "2026-11-24T22:20:36.199Z"
+ },
+ {
+  "cve": "CVE-2026-132727",
+  "cna": "wikimedia-foundation",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": 5.3,
+  "datePublished": "2026-11-24T22:20:39.230Z"
+ },
+ {
+  "cve": "CVE-2026-132743",
+  "cna": "wikimedia-foundation",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:N/SI:L/SA:N",
+  "published": 5.3,
+  "datePublished": "2026-11-24T22:21:08.335Z"
+ },
+ {
+  "cve": "CVE-2026-137454",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": 6.9,
+  "datePublished": "2026-11-26T16:01:55.254Z"
+ },
+ {
+  "cve": "CVE-2026-137459",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": 8.7,
+  "datePublished": "2026-11-26T16:01:49.708Z"
+ },
+ {
+  "cve": "CVE-2026-137463",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+  "published": 9.1,
+  "datePublished": "2026-11-26T16:01:45.182Z"
+ },
+ {
+  "cve": "CVE-2026-137468",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": 8.7,
+  "datePublished": "2026-11-26T16:01:39.345Z"
+ },
+ {
+  "cve": "CVE-2026-137472",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N",
+  "published": 8.2,
+  "datePublished": "2026-11-26T16:01:34.876Z"
+ },
+ {
+  "cve": "CVE-2026-137477",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": 6.3,
+  "datePublished": "2026-11-26T16:01:29.339Z"
+ },
+ {
+  "cve": "CVE-2026-118898",
+  "cna": "EEF",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "published": 8.7,
+  "datePublished": "2026-11-25T04:42:17.564Z"
+ },
+ {
+  "cve": "CVE-2026-132685",
+  "cna": "wikimedia-foundation",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": 5.1,
+  "datePublished": "2026-11-24T22:33:44.781Z"
+ },
+ {
+  "cve": "CVE-2026-132687",
+  "cna": "wikimedia-foundation",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": 5.1,
+  "datePublished": "2026-11-24T22:33:49.949Z"
+ },
+ {
+  "cve": "CVE-2026-134875",
+  "cna": "GV",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:N/VI:N/VA:N/SC:H/SI:N/SA:N",
+  "published": 4.9,
+  "datePublished": "2026-11-25T00:29:40.616Z"
+ },
+ {
+  "cve": "CVE-2026-137486",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": 6.9,
+  "datePublished": "2026-11-26T16:01:18.966Z"
+ },
+ {
+  "cve": "CVE-2026-137490",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": 8.7,
+  "datePublished": "2026-11-26T16:01:14.449Z"
+ },
+ {
+  "cve": "CVE-2026-137495",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N",
+  "published": 7.1,
+  "datePublished": "2026-11-26T16:01:08.711Z"
+ },
+ {
+  "cve": "CVE-2026-137499",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": 9.3,
+  "datePublished": "2026-11-26T16:01:04.192Z"
+ },
+ {
+  "cve": "CVE-2026-137505",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+  "published": 6.9,
+  "datePublished": "2026-11-26T16:00:58.495Z"
+ },
+ {
+  "cve": "CVE-2026-137511",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N",
+  "published": 7.2,
+  "datePublished": "2026-11-26T16:00:53.946Z"
+ },
+ {
+  "cve": "CVE-2026-137516",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": 5.3,
+  "datePublished": "2026-11-26T16:00:48.194Z"
+ },
+ {
+  "cve": "CVE-2026-128061",
+  "cna": "icscert",
+  "vector": "CVSS:4.0/AV:L/AC:H/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": 7.1,
+  "datePublished": "2026-12-01T19:59:35.468Z"
+ },
+ {
+  "cve": "CVE-2026-128062",
+  "cna": "icscert",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": 6.9,
+  "datePublished": "2026-12-01T19:59:46.374Z"
+ },
+ {
+  "cve": "CVE-2026-137931",
+  "cna": "AMZN",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": 7.3,
+  "datePublished": "2026-12-01T20:07:55.051Z"
+ },
+ {
+  "cve": "CVE-2026-137932",
+  "cna": "AMZN",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": 7.3,
+  "datePublished": "2026-12-01T20:08:52.281Z"
+ },
+ {
+  "cve": "CVE-2026-137933",
+  "cna": "AMZN",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": 8.5,
+  "datePublished": "2026-12-01T20:10:01.169Z"
+ },
+ {
+  "cve": "CVE-2026-137934",
+  "cna": "AMZN",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": 6.7,
+  "datePublished": "2026-12-01T20:11:19.495Z"
+ },
+ {
+  "cve": "CVE-2026-137935",
+  "cna": "AMZN",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": 8.5,
+  "datePublished": "2026-12-01T20:12:51.713Z"
+ },
+ {
+  "cve": "CVE-2026-128050",
+  "cna": "icscert",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": 9.3,
+  "datePublished": "2026-12-01T19:59:21.269Z"
+ },
+ {
+  "cve": "CVE-2026-137521",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+  "published": 5.3,
+  "datePublished": "2026-11-26T16:00:42.972Z"
+ },
+ {
+  "cve": "CVE-2026-137526",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "published": 8.7,
+  "datePublished": "2026-11-26T16:00:37.208Z"
+ },
+ {
+  "cve": "CVE-2026-137531",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+  "published": 7.1,
+  "datePublished": "2026-11-26T16:00:32.631Z"
+ },
+ {
+  "cve": "CVE-2026-137537",
+  "cna": "VulnCheck",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+  "published": 7.1,
+  "datePublished": "2026-11-26T16:00:26.792Z"
+ }
+]

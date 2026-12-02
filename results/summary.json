@@ -1,0 +1,43 @@
+{
+  "project": "automotive-ot-risk-iec62443-cvss",
+  "headline": "A cyber risk register for a UK vehicle manufacturer: 10 technologies assessed, 4 rated critical, with 9 of 10 reported CVSS v3.1 scores reproduced exactly from published vectors.",
+  "metrics": [
+    {
+      "label": "Technologies assessed",
+      "value": "10"
+    },
+    {
+      "label": "Rated critical",
+      "value": "4"
+    },
+    {
+      "label": "Rated high (executive summary)",
+      "value": "2"
+    },
+    {
+      "label": "Rated high (risk register)",
+      "value": "0"
+    },
+    {
+      "label": "Frameworks evaluated",
+      "value": "4"
+    },
+    {
+      "label": "v3.1 scores reproduced",
+      "value": "9 of 10"
+    },
+    {
+      "label": "CVEs in CISA KEV",
+      "value": "0 of 13"
+    },
+    {
+      "label": "CVEs with EPSS of 10% or more",
+      "value": "2"
+    },
+    {
+      "label": "v4.0 vectors derived with assumptions",
+      "value": "12"
+    }
+  ],
+  "charts": []
+}
